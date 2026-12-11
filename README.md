@@ -10,6 +10,7 @@ Welcome to the GitHub page of Freek van den Berg — a space where technology, c
 - [Education Portfolio](https://github.com/fatvdbergdotus/education/blob/main/README.md)
 - [Artificial intelligence](https://github.com/fatvdbergdotus/ai)
   - [Data science glossary](https://github.com/fatvdbergdotus/ai/tree/main/data_science/glossary.md)
+  - [The Wine Quality Prediction Project](https://github.com/fatvdbergdotus/ai/tree/main/python/wine_quality)
 - [Workshops, Presentations and Posters](https://github.com/fatvdbergdotus/workshops-and-presentations)
 
 ## Work
